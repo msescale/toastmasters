@@ -35,7 +35,7 @@ The game can be used during in-person, virtual or hybrid Toastmasters meetings.
 
 ### Play Offline
 
-Download the `toastmasters_table_topics.html` file from this repository and open it using Chrome, Microsoft Edge, Firefox or Safari.
+Download the `toastmasters_table_topics.html` file from this repository on a computer and open it using Chrome, Microsoft Edge, Firefox or Safari.
 
 No additional software or internet connection is required once the file has been downloaded.
 
